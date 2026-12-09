@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Manish Web Technologies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="index.html">Manish Web Technologies</a>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav><ul id="nav-links" class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html" class="active">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<section class="page-title"><div class="container"><h1>Contact Us</h1><p>We would love to hear about your project</p></div></section>
+<section class="section">
+  <div class="container two-col">
+    <div>
+      <h2>Get in touch</h2>
+      <p><strong>Location:</strong> Bettiah, Bihar, India</p>
+      <p><strong>Email:</strong> <a href="mailto:yadavmanishk364@gmail.com">yadavmanishk364@gmail.com</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/yadavmanishk364-web" target="_blank" rel="noopener">github.com/yadavmanishk364-web</a></p>
+    </div>
+    <form id="contact-form" class="card" novalidate>
+      <label for="name">Name</label>
+      <input id="name" type="text" placeholder="Your name">
+      <small class="err" data-for="name"></small>
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="you@example.com">
+      <small class="err" data-for="email"></small>
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Tell us about your project"></textarea>
+      <small class="err" data-for="message"></small>
+      <button class="btn" type="submit">Send Message</button>
+      <p id="form-status" class="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Manish Web Technologies. All rights reserved.</p>
+    <p><a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="services.html">Services</a> | <a href="contact.html">Contact</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
