@@ -62,3 +62,21 @@ document.addEventListener('DOMContentLoaded', function () {
   });
   nav.appendChild(btn);
 });
+
+/* Scroll animation */
+document.addEventListener('DOMContentLoaded', function () {
+  if (!('IntersectionObserver' in window)) return;
+  var items = document.querySelectorAll('[class*="card"], h2');
+  var obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  items.forEach(function (el) {
+    el.classList.add('reveal');
+    obs.observe(el);
+  });
+});

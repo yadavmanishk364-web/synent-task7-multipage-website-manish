@@ -74,3 +74,8 @@ form .btn { margin-top: 16px; }
 #theme-toggle { background: rgba(255,255,255,0.15); color: #fff; border: 1px solid rgba(255,255,255,0.5); padding: 6px 14px; border-radius: 20px; cursor: pointer; font-size: 0.9rem; margin-left: 16px; }
 #theme-toggle:hover { background: rgba(255,255,255,0.3); }
 body, [class*="card"] { transition: background 0.3s, color 0.3s; }
+
+/* Scroll animation */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
