@@ -1,0 +1,38 @@
+// Mobile menu toggle
+const toggle = document.getElementById("menu-toggle");
+const links = document.getElementById("nav-links");
+if (toggle && links) {
+  toggle.addEventListener("click", () => {
+    const open = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open);
+  });
+}
+
+// Contact form validation (front-end only, no data is sent anywhere)
+const form = document.getElementById("contact-form");
+if (form) {
+  const setError = (id, msg) => {
+    document.querySelector(`.err[data-for="${id}"]`).textContent = msg;
+  };
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = form.name.value.trim();
+    const email = form.email.value.trim();
+    const message = form.message.value.trim();
+    const status = document.getElementById("form-status");
+    let valid = true;
+
+    setError("name", ""); setError("email", ""); setError("message", "");
+    status.textContent = ""; status.classList.remove("ok");
+
+    if (name.length < 2) { setError("name", "Please enter your name."); valid = false; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setError("email", "Please enter a valid email."); valid = false; }
+    if (message.length < 10) { setError("message", "Message must be at least 10 characters."); valid = false; }
+
+    if (valid) {
+      status.textContent = "Thank you, " + name + "! Your message has been recorded (demo form).";
+      status.classList.add("ok");
+      form.reset();
+    }
+  });
+}
