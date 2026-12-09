@@ -1,4 +1,4 @@
-:root { --primary: #1e3c72; --accent: #2a7de1; --bg: #f5f8fc; --text: #1c2b3a; --muted: #5b6b7b; }
+:root { --primary: #16a34a; --accent: #2a7de1; --bg: #f5f8fc; --text: #1c2b3a; --muted: #5b6b7b; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: "Segoe UI", Arial, sans-serif; color: var(--text); background: #fff; line-height: 1.6; }
 .container { width: 100%; max-width: 1050px; margin: 0 auto; padding: 0 20px; }
