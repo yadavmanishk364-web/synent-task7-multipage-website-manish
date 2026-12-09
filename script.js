@@ -36,3 +36,29 @@ if (form) {
     }
   });
 }
+
+/* Dark mode toggle */
+document.addEventListener('DOMContentLoaded', function () {
+  var root = document.documentElement;
+  if (localStorage.getItem('theme') === 'dark') root.setAttribute('data-theme', 'dark');
+  var nav = document.querySelector('.nav-bar');
+  if (!nav) return;
+  var btn = document.createElement('button');
+  btn.id = 'theme-toggle';
+  btn.type = 'button';
+  function label() {
+    btn.textContent = root.getAttribute('data-theme') === 'dark' ? 'Light' : 'Dark';
+  }
+  label();
+  btn.addEventListener('click', function () {
+    if (root.getAttribute('data-theme') === 'dark') {
+      root.removeAttribute('data-theme');
+      localStorage.setItem('theme', 'light');
+    } else {
+      root.setAttribute('data-theme', 'dark');
+      localStorage.setItem('theme', 'dark');
+    }
+    label();
+  });
+  nav.appendChild(btn);
+});
